@@ -1,0 +1,282 @@
+2025-11-26 11:22:04 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:04 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:22:04 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:22:04 - TradingBot - INFO - Timestamp: 2025-11-26 11:22:04
+2025-11-26 11:22:04 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:04 - TradingBot - INFO - Fetching account balance...
+2025-11-26 11:22:05 - TradingBot - INFO - Account Balance:
+2025-11-26 11:22:05 - TradingBot - INFO -   BTC: 0.01000000
+2025-11-26 11:22:05 - TradingBot - INFO -   USDT: 5000.00000000
+2025-11-26 11:22:05 - TradingBot - INFO -   USDC: 5000.00000000
+2025-11-26 11:22:37 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:37 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:22:37 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:22:37 - TradingBot - INFO - Timestamp: 2025-11-26 11:22:37
+2025-11-26 11:22:37 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:37 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:22:37 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.001
+}
+2025-11-26 11:22:37 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:22:38 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:22:39 - TradingBot - ERROR - ERROR: BinanceAPIException
+2025-11-26 11:22:39 - TradingBot - ERROR - Message: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-26 11:22:39 - TradingBot - ERROR - Binance API Error Code: -4164
+2025-11-26 11:22:39 - TradingBot - ERROR - Binance API Error Message: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-26 11:22:56 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:56 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:22:56 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:22:56 - TradingBot - INFO - Timestamp: 2025-11-26 11:22:56
+2025-11-26 11:22:56 - TradingBot - INFO - ============================================================
+2025-11-26 11:22:56 - TradingBot - INFO - API REQUEST: PLACE_LIMIT_ORDER
+2025-11-26 11:22:56 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "quantity": 0.001,
+  "price": 50000.0,
+  "timeInForce": "GTC"
+}
+2025-11-26 11:22:56 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:22:57 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:22:58 - TradingBot - ERROR - ERROR: BinanceAPIException
+2025-11-26 11:22:58 - TradingBot - ERROR - Message: APIError(code=-4024): Limit price can't be lower than 83118.17.
+2025-11-26 11:22:58 - TradingBot - ERROR - Binance API Error Code: -4024
+2025-11-26 11:22:58 - TradingBot - ERROR - Binance API Error Message: Limit price can't be lower than 83118.17.
+2025-11-26 11:23:58 - TradingBot - INFO - ============================================================
+2025-11-26 11:23:58 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:23:58 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:23:58 - TradingBot - INFO - Timestamp: 2025-11-26 11:23:58
+2025-11-26 11:23:58 - TradingBot - INFO - ============================================================
+2025-11-26 11:23:58 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:23:58 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 1e-11
+}
+2025-11-26 11:23:58 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:24:00 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:24:00 - TradingBot - ERROR - ERROR: BinanceAPIException
+2025-11-26 11:24:00 - TradingBot - ERROR - Message: APIError(code=-1102): Mandatory parameter 'quantity' was not sent, was empty/null, or malformed.
+2025-11-26 11:24:00 - TradingBot - ERROR - Binance API Error Code: -1102
+2025-11-26 11:24:00 - TradingBot - ERROR - Binance API Error Message: Mandatory parameter 'quantity' was not sent, was empty/null, or malformed.
+2025-11-26 11:26:51 - TradingBot - INFO - ============================================================
+2025-11-26 11:26:51 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:26:51 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:26:51 - TradingBot - INFO - Timestamp: 2025-11-26 11:26:51
+2025-11-26 11:26:51 - TradingBot - INFO - ============================================================
+2025-11-26 11:26:52 - TradingBot - INFO - Retrieved requirements for BTCUSDT
+2025-11-26 11:27:01 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:01 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:27:01 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:27:01 - TradingBot - INFO - Timestamp: 2025-11-26 11:27:01
+2025-11-26 11:27:01 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:01 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:27:01 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.001
+}
+2025-11-26 11:27:01 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:27:02 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:27:03 - TradingBot - DEBUG - Formatted quantity from 0.001 to 0.001
+2025-11-26 11:27:03 - TradingBot - ERROR - ERROR: BinanceAPIException
+2025-11-26 11:27:03 - TradingBot - ERROR - Message: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-26 11:27:03 - TradingBot - ERROR - Binance API Error Code: -4164
+2025-11-26 11:27:03 - TradingBot - ERROR - Binance API Error Message: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-26 11:27:36 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:36 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:27:36 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:27:36 - TradingBot - INFO - Timestamp: 2025-11-26 11:27:36
+2025-11-26 11:27:36 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:37 - TradingBot - INFO - Current price for BTCUSDT: 87531.9
+2025-11-26 11:27:45 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:45 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:27:45 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:27:45 - TradingBot - INFO - Timestamp: 2025-11-26 11:27:45
+2025-11-26 11:27:45 - TradingBot - INFO - ============================================================
+2025-11-26 11:27:45 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:27:45 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.002
+}
+2025-11-26 11:27:45 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:27:46 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:27:46 - TradingBot - DEBUG - Formatted quantity from 0.002 to 0.002
+2025-11-26 11:27:46 - TradingBot - INFO - Current price for BTCUSDT: 87529.1
+2025-11-26 11:27:47 - TradingBot - INFO - API RESPONSE: Success
+2025-11-26 11:27:47 - TradingBot - DEBUG - Response: {
+  "orderId": 10626863274,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "Z16GbMf8cewbRcSwQTp9Ez",
+  "price": "0.00",
+  "avgPrice": "0.00",
+  "origQty": "0.002",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1764136668958
+}
+2025-11-26 11:28:00 - TradingBot - INFO - ============================================================
+2025-11-26 11:28:00 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:28:00 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:28:00 - TradingBot - INFO - Timestamp: 2025-11-26 11:28:00
+2025-11-26 11:28:00 - TradingBot - INFO - ============================================================
+2025-11-26 11:28:00 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:28:00 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.0001
+}
+2025-11-26 11:28:00 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:28:01 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:28:02 - TradingBot - ERROR - Quantity 0.0001 is below minimum 0.001
+2025-11-26 11:28:02 - TradingBot - ERROR - ERROR: ValueError
+2025-11-26 11:28:02 - TradingBot - ERROR - Message: Quantity must be at least 0.001
+2025-11-26 11:28:10 - TradingBot - INFO - ============================================================
+2025-11-26 11:28:10 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:28:10 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:28:10 - TradingBot - INFO - Timestamp: 2025-11-26 11:28:10
+2025-11-26 11:28:10 - TradingBot - INFO - ============================================================
+2025-11-26 11:28:10 - TradingBot - INFO - Fetching account balance...
+2025-11-26 11:28:11 - TradingBot - INFO - Account Balance:
+2025-11-26 11:28:11 - TradingBot - INFO -   BTC: 0.01000000
+2025-11-26 11:28:11 - TradingBot - INFO -   USDT: 4999.92997104
+2025-11-26 11:28:11 - TradingBot - INFO -   USDC: 5000.00000000
+2025-11-26 11:30:55 - TradingBot - INFO - ============================================================
+2025-11-26 11:30:55 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:30:55 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:30:55 - TradingBot - INFO - Timestamp: 2025-11-26 11:30:55
+2025-11-26 11:30:55 - TradingBot - INFO - ============================================================
+2025-11-26 11:30:57 - TradingBot - INFO - Current price for BTCUSDT: 87460.9
+2025-11-26 11:31:16 - TradingBot - INFO - ============================================================
+2025-11-26 11:31:16 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:31:16 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:31:16 - TradingBot - INFO - Timestamp: 2025-11-26 11:31:16
+2025-11-26 11:31:16 - TradingBot - INFO - ============================================================
+2025-11-26 11:31:17 - TradingBot - INFO - Retrieved requirements for BTCUSDT
+2025-11-26 11:31:59 - TradingBot - INFO - ============================================================
+2025-11-26 11:31:59 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:31:59 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:31:59 - TradingBot - INFO - Timestamp: 2025-11-26 11:31:59
+2025-11-26 11:31:59 - TradingBot - INFO - ============================================================
+2025-11-26 11:31:59 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:31:59 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.0001
+}
+2025-11-26 11:31:59 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:32:01 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:32:01 - TradingBot - ERROR - Quantity 0.0001 is below minimum 0.001
+2025-11-26 11:32:01 - TradingBot - ERROR - ERROR: ValueError
+2025-11-26 11:32:01 - TradingBot - ERROR - Message: Quantity must be at least 0.001
+2025-11-26 11:32:13 - TradingBot - INFO - ============================================================
+2025-11-26 11:32:13 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:32:13 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:32:13 - TradingBot - INFO - Timestamp: 2025-11-26 11:32:13
+2025-11-26 11:32:13 - TradingBot - INFO - ============================================================
+2025-11-26 11:32:13 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:32:13 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": 0.002
+}
+2025-11-26 11:32:13 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:32:14 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:32:15 - TradingBot - DEBUG - Formatted quantity from 0.002 to 0.002
+2025-11-26 11:32:15 - TradingBot - INFO - Current price for BTCUSDT: 87467.6
+2025-11-26 11:32:16 - TradingBot - INFO - API RESPONSE: Success
+2025-11-26 11:32:16 - TradingBot - DEBUG - Response: {
+  "orderId": 10626865842,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "s7d171MLo7YARb5twAIFcE",
+  "price": "0.00",
+  "avgPrice": "0.00",
+  "origQty": "0.002",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1764136937525
+}
+2025-11-26 11:39:17 - TradingBot - INFO - ============================================================
+2025-11-26 11:39:17 - TradingBot - INFO - Trading Bot Initialized
+2025-11-26 11:39:17 - TradingBot - INFO - Mode: TESTNET
+2025-11-26 11:39:17 - TradingBot - INFO - Timestamp: 2025-11-26 11:39:17
+2025-11-26 11:39:17 - TradingBot - INFO - ============================================================
+2025-11-26 11:39:17 - TradingBot - INFO - API REQUEST: PLACE_MARKET_ORDER
+2025-11-26 11:39:17 - TradingBot - DEBUG - Parameters: {
+  "symbol": "BTCUSDT",
+  "side": "SELL",
+  "type": "MARKET",
+  "quantity": 0.002
+}
+2025-11-26 11:39:17 - TradingBot - INFO - Validating symbol: BTCUSDT
+2025-11-26 11:39:18 - TradingBot - INFO - Symbol BTCUSDT is valid and tradeable
+2025-11-26 11:39:18 - TradingBot - DEBUG - Formatted quantity from 0.002 to 0.002
+2025-11-26 11:39:19 - TradingBot - INFO - Current price for BTCUSDT: 87615.6
+2025-11-26 11:39:20 - TradingBot - INFO - API RESPONSE: Success
+2025-11-26 11:39:20 - TradingBot - DEBUG - Response: {
+  "orderId": 10626869896,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "wMDRhZMTAJHsE4oFfPEKyb",
+  "price": "0.00",
+  "avgPrice": "0.00",
+  "origQty": "0.002",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1764137361377
+}
